@@ -89,7 +89,9 @@ app.post('/api/feedback', async (req, res) => {
         res.status(500).json({ error: "Failed" });
     }
 });
+// لازم تضيفي هذا السطر أولاً عشان السيرفر يفهم شو يعني PORT
+const PORT = process.env.PORT || 3000; 
 
 app.listen(PORT, () => {
-    console.log("🚀 Server running on port ${port}");
+    console.log(`Server running on port ${PORT}`);
 });
